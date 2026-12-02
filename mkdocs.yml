@@ -1,0 +1,79 @@
+site_name: Help Desk Toolkit
+site_description: Personal IT help desk reference - troubleshooting, commands, escalation, and documentation templates.
+site_url: https://tsyruk.github.io/helpdesk-toolkit/
+repo_url: https://github.com/tsyruk/helpdesk-toolkit
+repo_name: tsyruk/helpdesk-toolkit
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Troubleshooting:
+      - troubleshooting/index.md
+      - No Internet: troubleshooting/no-internet.md
+      - Slow Computer: troubleshooting/slow-computer.md
+      - Printer Problems: troubleshooting/printer.md
+      - Password and Lockouts: troubleshooting/password-lockout.md
+      - Outlook Issues: troubleshooting/outlook.md
+      - VPN Issues: troubleshooting/vpn.md
+  - Communication:
+      - communication/index.md
+  - Commands:
+      - commands/index.md
+      - CMD: commands/cmd.md
+      - PowerShell: commands/powershell.md
+      - Run Commands: commands/run-commands.md
+  - Escalation:
+      - escalation/index.md
+  - Documentation:
+      - documentation/index.md
+      - Ticket Templates: documentation/templates.md
+      - Examples: documentation/examples.md
+  - Reference:
+      - reference/index.md
+      - Shortcuts: reference/shortcuts.md
+      - Admin Tools: reference/admin-tools.md
+      - Networking Basics: reference/networking.md
+  - About: about.md
